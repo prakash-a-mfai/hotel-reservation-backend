@@ -1,0 +1,4 @@
+com\Reservation\reservation\entity\Reservation.class
+com\Reservation\reservation\ReservationApplication.class
+com\Reservation\reservation\controller\ReservationController.class
+com\Reservation\reservation\repository\ReservationRepository.class
